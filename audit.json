@@ -1,0 +1,116 @@
+{
+ "repo": "namat4131-lgtm/rooh-wa-rayhan-hadith",
+ "transferredAt": "2026-12-18",
+ "sourceRepository": "nawafalchaddad-hash/rawh-wa-rayhan-quran",
+ "sourceMainCommit": "a43e1dde58bd2ae6f1368a25ac76abf1982bf3d7",
+ "method": "byte-for-byte via GitHub git blob API; git blob SHA of every file verified identical to source",
+ "files": [
+  {
+   "sourcePath": "data/hadith-licensed/abu-dawud.json.gz.b64",
+   "path": "data/hadith-licensed/abu-dawud.json.gz.b64",
+   "size": 1342791,
+   "gitBlobSha": "f5e1d10759cd478fa0da753ff966b0d5c3337039",
+   "sha256": "da57945007b2dfa65d9a32eb0d198407d9d6abf85eb9d50e3b1e515eaaec4f04"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-01",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-01",
+   "size": 786689,
+   "gitBlobSha": "e74cb1e88c635aa89cd02cb2e0c9a9a8aa36ee8f",
+   "sha256": "7b95388ff96c562063db30a5b5567b389254a22d6a42bdf076bd60f4efad3311"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-02",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-02",
+   "size": 786689,
+   "gitBlobSha": "67713be871b7497d9054e47212f7f9e8884b4eb7",
+   "sha256": "dac9bf797f520a96e84afce5c136f17073d40d8e0bc4c3a7746118949e111b31"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-03",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-03",
+   "size": 786689,
+   "gitBlobSha": "2618e1ddf7a56eccdbb9d4c9fb894cff502d91d6",
+   "sha256": "6a766778b005d89ce79574637d895222112c323fed9f8a8038b8d8db8f52ff89"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-04",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-04",
+   "size": 786689,
+   "gitBlobSha": "846fb1e920d83517d641867afc3a8fed5353fc71",
+   "sha256": "393c99f785912ffa49400cf70e28f60260a0c6effd41a930e22f10f2390a8e5d"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-05",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-05",
+   "size": 786689,
+   "gitBlobSha": "cbc0233cb7a4ea4888da90708415cdb303354ce7",
+   "sha256": "ba0a28040dc9ceca99e45675c630fca1020ddbd6610947bef3b885dd177da8d6"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-06",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-06",
+   "size": 786689,
+   "gitBlobSha": "e184b99fe450e0e7a47c6ba65bccca9932f931ea",
+   "sha256": "7493387c560bb24ef119e6dab7ecdaeb533bd3066cdfe2397094212682d4d239"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-07",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-07",
+   "size": 786689,
+   "gitBlobSha": "88e0b27ded42b7c9ddd08b655d5baa46882819c1",
+   "sha256": "aeded191ddcfb7d1341a40b55a02b8262992bb9c4ea22e54764a7d5840c98df2"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ahmad.json.gz.b64.part-08",
+   "path": "data/hadith-licensed/ahmad.json.gz.b64.part-08",
+   "size": 786687,
+   "gitBlobSha": "ba7a4931547760763787dbe94bec86fcfc784ea4",
+   "sha256": "9a85cacc51c619cddbc3c2b965c5d531b7aa9eae89e22041f89acb0ad317b352"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/bukhari.json.gz.b64",
+   "path": "data/hadith-licensed/bukhari.json.gz.b64",
+   "size": 2136045,
+   "gitBlobSha": "95ec3098294a97e380faf971b02c4c7b55970493",
+   "sha256": "7edcbbbd1f60434f01f3a964a01c7075051af50e7e9564ae00bae47d542bab14"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/ibn-majah.json.gz.b64",
+   "path": "data/hadith-licensed/ibn-majah.json.gz.b64",
+   "size": 935072,
+   "gitBlobSha": "1e7c4467181aeb458c36504820eceb6009b07d76",
+   "sha256": "a6c8b4e3bb4f2d02a3fc0582ce5a6628086896127174a1af5689c8ea27be0e65"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/malik.json.gz.b64",
+   "path": "data/hadith-licensed/malik.json.gz.b64",
+   "size": 488792,
+   "gitBlobSha": "4fe8c655cc7ddc02bc4fefc6aefb8272683c7143",
+   "sha256": "ddb35b33610c3dfdde0ee99e22d818cb0d7acd4f21d4dd9bfa89231e38a2cbd9"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/muslim.json.gz.b64",
+   "path": "data/hadith-licensed/muslim.json.gz.b64",
+   "size": 1750624,
+   "gitBlobSha": "845b7ce535f5b9188299f8ef119d2fa8d1d1e63b",
+   "sha256": "0cffc23e5d181023d33a2d90418fb263ed53812c98e5146b7557a2c3eb8bfbdd"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/nasai.json.gz.b64",
+   "path": "data/hadith-licensed/nasai.json.gz.b64",
+   "size": 715557,
+   "gitBlobSha": "c0a06de4f748ae3864b488ab6171d6b4467d74e9",
+   "sha256": "6207910b2ba13ec10cb464b68c7643e7f0578873e34da998cd712fd1a8a88686"
+  },
+  {
+   "sourcePath": "data/hadith-licensed/tirmidhi.json.gz.b64",
+   "path": "data/hadith-licensed/tirmidhi.json.gz.b64",
+   "size": 1322208,
+   "gitBlobSha": "427b1a531a139c6457cce935cdf2a0968f5e1a65",
+   "sha256": "65138496f79d0c35b54a647eb174cb46f25a529a4b5ef5d95d127bec19994fa8"
+  }
+ ],
+ "fileCount": 15,
+ "totalBytes": 14984599
+}
